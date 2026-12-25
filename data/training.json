@@ -1,0 +1,34 @@
+{
+  "heat/deeponet": {
+    "train_seconds": 29.39210420002928,
+    "parameters": 82817,
+    "final_train_mse": 0.051112953186035155,
+    "steps": 12000,
+    "device": "NVIDIA GeForce RTX 2050",
+    "data_seconds": 3.170382599986624
+  },
+  "heat/fno": {
+    "train_seconds": 74.88314539997373,
+    "parameters": 137633,
+    "final_train_mse": 0.003223040819168091,
+    "steps": 12000,
+    "device": "NVIDIA GeForce RTX 2050",
+    "data_seconds": 3.170382599986624
+  },
+  "diffusion/deeponet": {
+    "train_seconds": 28.591303699999116,
+    "parameters": 82817,
+    "final_train_mse": 0.1945952606201172,
+    "steps": 12000,
+    "device": "NVIDIA GeForce RTX 2050",
+    "data_seconds": 1.0541198000428267
+  },
+  "diffusion/fno": {
+    "train_seconds": 74.57221760001266,
+    "parameters": 137633,
+    "final_train_mse": 0.07820621490478516,
+    "steps": 12000,
+    "device": "NVIDIA GeForce RTX 2050",
+    "data_seconds": 1.0541198000428267
+  }
+}
